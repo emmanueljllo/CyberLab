@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#07111f">
+  <title>CyberLab - Laboratorio de Ciberseguridad</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <link rel="stylesheet" href="assets/css/dashboard.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <div class="brand">
+        <div class="brand-mark" aria-hidden="true">CL</div>
+        <div><strong>CyberLab</strong><span>Security Operations</span></div>
+      </div>
+      <nav class="nav" aria-label="Navegación principal">
+        <a href="#dashboard" data-section="dashboard" class="active"><span>⌂</span>Dashboard</a>
+        <a href="#osint" data-section="osint"><span>◎</span>Herramientas OSINT</a>
+        <a href="#email-analysis" data-section="email-analysis"><span>@</span>Análisis de correos</a>
+        <a href="#username-analysis" data-section="username-analysis"><span>◉</span>Investigación de usuarios</a>
+        <a href="#domain-analysis" data-section="domain-analysis"><span>⌁</span>Análisis de dominios</a>
+        <a href="#ip-analysis" data-section="ip-analysis"><span>⌖</span>Análisis de IP</a>
+        <a href="#threat-analysis" data-section="threat-analysis"><span>⚠</span>Análisis de amenazas</a>
+        <a href="#risk-management" data-section="risk-management"><span>△</span>Gestión de riesgos</a>
+        <a href="#risk-matrix" data-section="risk-matrix"><span>▦</span>Matriz de riesgos</a>
+        <a href="#treatment-plan" data-section="treatment-plan"><span>✓</span>Plan de tratamiento</a>
+        <a href="#laboratory" data-section="laboratory"><span>⌬</span>Laboratorio práctico</a>
+        <a href="#documentation" data-section="documentation"><span>▤</span>Documentación</a>
+        <a href="#history" data-section="history"><span>↺</span>Historial</a>
+        <a href="#settings" data-section="settings"><span>⚙</span>Configuración</a>
+      </nav>
+    </aside>
+    <div class="sidebar-overlay" id="sidebarOverlay"></div>
+    <main class="main">
+      <header class="topbar">
+        <button class="icon-button menu-button" id="menuButton" aria-label="Abrir menú">☰</button>
+        <div class="breadcrumbs"><span>CyberLab</span><b id="breadcrumb">Dashboard</b></div>
+        <div class="top-actions">
+          <span class="environment"><i></i> Entorno local</span>
+          <button class="icon-button" id="themeButton" aria-label="Cambiar tema">☼</button>
+        </div>
+      </header>
+      <div id="app" class="content" aria-live="polite"></div>
+    </main>
+  </div>
+  <div id="toastRegion" class="toast-region"></div>
+  <script src="assets/js/api.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
